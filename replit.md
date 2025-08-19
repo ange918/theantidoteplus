@@ -17,7 +17,7 @@ Preferred communication style: Simple, everyday language.
 - **Responsive Design**: Mobile-first approach with burger menu navigation for smaller screens
 
 ### Design System
-- **Color Palette**: Crimson (#DC143C) and Peach (#FFDAB9) as primary colors, creating an elegant salon aesthetic
+- **Color Palette**: Wine Red (#722F37) and White (#FFFFFF) as primary colors, creating an elegant and sophisticated salon aesthetic
 - **Typography**: Montserrat font family with multiple weights (300, 400, 600, 700) from Google Fonts
 - **Layout System**: Container-based layout with max-width constraints and centered content
 
